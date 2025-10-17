@@ -1,0 +1,18 @@
+﻿# Envs
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Models
+models/*.gguf
+models/*.bin
+
+# IDE/OS
+.vscode/
+.DS_Store
